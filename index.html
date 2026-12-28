@@ -1,240 +1,77 @@
-
 <!DOCTYPE html>
-<html class="full" lang="en">
-<!-- Make sure the <html> tag is set to the .full CSS class. Change the background image in the full.css file. -->
-
+<html lang="en">
 <head>
-
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="">
-
-    <title>Brooklyn Lite</title>
-     <!--fonts-->
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600|Raleway:700|Satisfy" rel="stylesheet">
-
-    <!--  CSS -->
-    <link rel="stylesheet" href="css/flexboxgrid.css">
-    <link rel="stylesheet" href="css/style.css">
-
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brooklyn Lite</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Raleway:wght@700&family=Satisfy&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-  <Header>
-
-            <nav>
-               
-                    <div class="row bottom-xs bottom-sm bottom-md bottom-lg nav-bar">
-                        <div class="col-xs-4 col-sm-4 col-md-12 col-lg-4">
-                           <a href="index.html"><img src="images/Brooklyn Logo.png" alt="logo"></a>
-                        </div>
-                        <div class="col-xs-4 col-sm-4 col-md-12 col-lg-4">
-                                <ul class="nav">
-                                        <li><a href="index.html">Home</a></li>
-                                        <li><a href="#work">Work</a></li>
-                                        <li><a href="#blog">Blog</a></li>
-                                 </ul> 
-                        </div>
-                        <div class="col-xs-4 col-sm-4 col-md-12 col-lg-4">
-                            <a href="mailto:hadamaqal@gmail.com"><button>Get in Touch</button></a>
-                
-                         </div>
-                </div>
-              
-            </nav>
-           
-         <hr class="nav-divider">
-    <div class="container">
-     <div class="row hero">
-         <div class="col-xs-12 col-md-12 col-lg-12">
-                <h1><span>We are Design</span> Peronified</h1>
-                <button>Find Our More</button>
-         </div>
-     </div>
-    </div>
-  </Header>
-
-  <section id="about">
-    <div class="container">
-        <div class="row middle-xs middle-sm middle-md middle-lg">
-       <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6">
-         <h2><span>Time to say</span> Hello</h2>
-         <p>In the tumultuous business of cutting-in and attending to a whale, there is much running backwards and forwards among the crew. Now hands are wanted here, and then again hands are wanted there. There is no staying in any one place; for at one and the same time everything has to be done everywhere. It is much the same with him who endeavors the description of the scene. We must now retrace our way a little while further.</p>
-       </div>
-       <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6">
-          <img src="images/Rectangle 18.png" class="img-responsive" alt="">
-       </div>
-    </div>
-    </div>
-  </section>
-
-  <div class="section-divider">
-    <div class="container">
-       <img src="images/Section-Divider.png">
-    </div>
+<header>
+  <nav class="wrap">
+    <a href="#"><img src="images/Brooklyn Logo.png" alt="Brooklyn Lite"></a>
+    <div><a href="#work">Work</a><a href="#blog">Blog</a><a href="#contact">Contact</a></div>
+    <a class="button" href="#contact">Get in touch</a>
+  </nav>
+  <div class="hero wrap">
+    <h1><span>We are Design</span>Personified</h1>
+    <a class="button" href="#about">Find out more</a>
   </div>
-
+</header>
+<main>
+  <section id="about" class="wrap about">
+    <div>
+      <h2><span>Time to say</span>Hello</h2>
+      <p>In the tumultuous business of cutting-in and attending to a whale, there is much running backwards and forwards among the crew. Now hands are wanted here, and then again hands are wanted there.</p>
+    </div>
+    <img src="images/Rectangle 18.png" alt="">
+  </section>
 
   <section id="work">
-        <div class="container">
-                <div class="row">
-                    <div class="col-xs-12 col-md-12 col-lg-12">
-                            <h2><span>Bringing you benchmark</span>PROJECTS</h2>
-                    </div>
-                </div>
-               </div>
-     <div class="portfolio">
-         <div class="item_1">
-             <img class="circle-img" src="images/portfolio-images/Container.png" alt="">
-             <img  class="img-text" src="images/portfolio-images/View project.png" alt="">
-            </div>
-         <div class="item_2"></div>
-         <div class="item_3"></div>
-         <div class="item_4"></div>
-         <div class="item_5"></div>
-         <div class="item_6"></div>
-         <div class="item_7"></div>
-         <div class="item_8"></div>
-         <div class="item_9"></div>
-         <div class="item_10"></div>
-         <div class="item_11"></div>
-         <div class="item_12"></div>
-         <div class="item_13"></div>
-         <div class="item_14"></div>
-         <div class="item_15"></div>
-     </div>
-  
-  </section>
-
-  <div class="section-divider">
-    <div class="container">
-       <img src="images/Section-Divider.png" class="img-responsive" alt="">
-    </div>
-  </div>
-
-  <section id="blog">
-    <div class="container">
-        <div class="row">
-            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
-                <h2><span>Always creating great</span>ARTICLES</h2>
-
-                <ul class="blog">
-                    <li class="blog1"><p><span>12th Septemper 2015</span> The Best coffee shops in n.y.c</p>
-                    </li>
-                    <li class="blog2"><p><span>8th Septemper 2015</span> How to get your design mojo back</p></li>
-                    <li class="blog3"><p><span>28th August 2015</span> My Week away in Yosemite</p></li>
-                    <li class="blog4"><p><span>3th Septemper 2015</span> The best foodie places in scunthorpe</p></li>
-                    
-                </ul>
-            <button>Show more</button>
-          </div>
-        </div>
+    <h2><span>Bringing you benchmark</span>Projects</h2>
+    <div class="gallery">
+      <img src="images/portfolio-images/1.png" alt="Project 1" loading="lazy">
+      <img src="images/portfolio-images/2.png" alt="Project 2" loading="lazy">
+      <img src="images/portfolio-images/3.png" alt="Project 3" loading="lazy">
+      <img src="images/portfolio-images/4.png" alt="Project 4" loading="lazy">
+      <img src="images/portfolio-images/5.png" alt="Project 5" loading="lazy">
+      <img src="images/portfolio-images/6.png" alt="Project 6" loading="lazy">
+      <img src="images/portfolio-images/7.png" alt="Project 7" loading="lazy">
+      <img src="images/portfolio-images/8.png" alt="Project 8" loading="lazy">
+      <img src="images/portfolio-images/9.png" alt="Project 9" loading="lazy">
+      <img src="images/portfolio-images/10.png" alt="Project 10" loading="lazy">
+      <img src="images/portfolio-images/11.png" alt="Project 11" loading="lazy">
+      <img src="images/portfolio-images/12.png" alt="Project 12" loading="lazy">
+      <img src="images/portfolio-images/13.png" alt="Project 13" loading="lazy">
+      <img src="images/portfolio-images/14.png" alt="Project 14" loading="lazy">
+      <img src="images/portfolio-images/15.png" alt="Project 15" loading="lazy">
     </div>
   </section>
 
-  <div class="section-divider">
-    <div class="container">
-       <img src="images/Section-Divider.png" class="img-responsive" alt="">
-    </div>
-  </div>
-  
-  <div class="container">
-      <div class="row">
-          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
-              <h2><span>Many ways to</span>Contact</h2>
-          </div>
-      </div>
-  </div>
-  <section id="contact">
-      <div class="container">
-          <div class="row  contact">
-              <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 address">
-                    <img src="images/Brooklyn Logo.png" alt="">
-                    <address>
-                        <p>The Bohemain Building <br>
-                        86 Prospect Park West <br>
-                        Brookly <br>
-                        MY 11270</p>
-                        <p>
-                        (717) 2039356 <br>
-                        (717) 2039367 <br>
-                        </p>
-                    <a href="mailto:sayhello@brooklyn.com">sayhello@brooklyn.com</a>
-                    </address>
-              </div>
-              <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 form">
-                            <form>
-                             <p>
-                              <label>
-                                <i class="fa fa-user-circle"></i>
-                                <input placeholder="Dieter Rams" type="text" name="name">
-                              </label>
-                            </p>
-                             <p>
-                              <label>
-                                <i class="fa fa-envelope"></i>
-                                <input placeholder="Please enter your email" type="email" name="email">
-                              </label>
-                              </p>
-                              <p>
-                        
-                                        <i class="fas fa-book"></i>
-                             <label>
-
-                                <input placeholder="Please enter a subject line" type="text" name="subject">
-                              </label>
-                              </p>
-                              <p>
-                              <label>
-                                <i class="text-a fas fa-pencil-alt"></i>
-                                  <textarea  name="textarea" id="" cols="20" rows="10" placeholder="Tell us a little more about your enquiry..."></textarea><br>
-                              </label>
-                            </p>
-                            <p>
-                              <button id="submit" type="submit">Submit</button>
-                               
-                             </p>
-                            </form>
-                           
-                            
-                   </div>
-             </div>
-      </div>
+  <section id="blog" class="wrap">
+    <h2><span>Always creating great</span>Articles</h2>
+    <article style="background-image:linear-gradient(#303030bb,#303030bb),url('images/no1.png')"><span>12th September 2015</span><h3>The best coffee shops in NYC</h3></article>
+    <article style="background-image:linear-gradient(#303030bb,#303030bb),url('images/Bitmap.png')"><span>8th September 2015</span><h3>How to get your design mojo back</h3></article>
+    <article style="background-image:linear-gradient(#303030bb,#303030bb),url('images/Bitmap2.png')"><span>3rd September 2015</span><h3>The best foodie places in Scunthorpe</h3></article>
+    <article style="background-image:linear-gradient(#303030bb,#303030bb),url('images/Bitmap3.png')"><span>28th August 2015</span><h3>My week away in Yosemite</h3></article>
   </section>
 
-  <footer>
-      <div class="container">
-          <div class="row">
-              <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
-                <ul class="footer-icons">
-                    <li><i class="fab fa-twitter"></i> TWITTER</li>
-                    <li><i class="fab fa-dribbble"></i>  DRIBBBLE</li>
-                    <li><i class="fab fa-instagram"></i> INSTAGRAM</li>
-                    <li><i class="fab fa-google-plus-g"></i> </i> GOOGLE +</li>
-                    <li><i class="fab fa-medium-m"></i>  MEDIUM</li>
-                    <li><i class="fab fa-vimeo-v"></i> VIMEO</li>
-
-                </ul>
-              </div>
-              <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 copyright">
-                 <p><SPan>brooklyn (lite) &copy; 2015 all right reserved</SPan></p>
-            </div>
-          </div>
-      </div>
-  </footer>
-
-
-
-    <!-- jQuery -->
-    <script src="js/jquery-3.2.0.min.js"></script>
-    <!-- Bootstrap Core JavaScript -->
-    <script src="js/bootstrap.min.js"></script>
-    <script defer src="/js/fontawesome-all.js"></script>
-    <script src="js/main.js"></script>
-
+  <section id="contact" class="wrap">
+    <h2><span>Many ways to</span>Contact</h2>
+    <div class="about">
+      <address>The Bohemian Building<br>86 Prospect Park West<br>Brooklyn<br>NY 11270<br><br><a href="mailto:sayhello@brooklyn.com">sayhello@brooklyn.com</a></address>
+      <!-- Replace YOUR_FORM_ID with the ID from formspree.io -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+        <label>Name <input name="name" autocomplete="name" required></label>
+        <label>Email <input type="email" name="email" autocomplete="email" required></label>
+        <label>Subject <input name="subject"></label>
+        <label>Message <textarea name="message" rows="6" required></textarea></label>
+        <button class="button">Send message</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>© 2015 Brooklyn Lite</footer>
 </body>
-
 </html>
